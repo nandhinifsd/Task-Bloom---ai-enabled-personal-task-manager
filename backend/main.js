@@ -20,7 +20,7 @@ const app = express();
 app.use(cors({
     origin: [
         "http://localhost:5173",
-        "https://taskbloomtaskmanager.netlify.app/"
+        "https://taskbloomtaskmanager.netlify.app"
     ],
     methods: ["GET", "POST", "PUT", "PATCH", "DELETE"],
     allowedHeaders: ["Content-Type", "Authorization"],
