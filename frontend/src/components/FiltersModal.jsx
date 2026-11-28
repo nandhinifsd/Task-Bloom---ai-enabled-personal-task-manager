@@ -8,9 +8,9 @@ const FiltersModal = ({ onClose, onApply }) => {
   const [sortBy,setSortBy]=useState("default");
 
   return (
-    <div className="fixed inset-0 z-50
+    <div className="fixed inset-0 z-150
                     flex items-center justify-center
-                    bg-black/40 px-4">
+                    bg-black/40 px-4 mt-10">
 
       <div className="w-full max-w-lg
                       bg-white rounded-2xl shadow-2xl
