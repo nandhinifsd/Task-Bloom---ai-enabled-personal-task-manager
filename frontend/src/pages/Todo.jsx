@@ -102,6 +102,7 @@ async function  handleToggleTodo(todo)
  {
   console.log(todo);
   // Only goal tasks need to be updated in the goals database
+  const updateid=todo.id || todo._id;
   if (todo.source !== "goal") {
 try{
    const updatedTodo = {
@@ -110,7 +111,7 @@ try{
   };
 
 const response=  await api.patch(
-    `/tasks/update/${todo.id}`,updatedTodo,axiosConfig);
+    `/tasks/update/${updateid}`,updatedTodo,axiosConfig);
   console.log(response.data);
   if(response.data.success === false)
   {
