@@ -76,7 +76,7 @@ const updateTask = async ( req, res ) =>
             
 
     }
-    catch{
+    catch(err){
         console.log(err);
           return res.status(500).json({
       message: "Error Occured while updating the tasks",
