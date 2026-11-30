@@ -20,7 +20,7 @@ const todoSlice = createSlice({
     // Remove completed task from Redux
     deleteTodo: (state, action) => {
       return state.filter(
-        (todo) => todo.id !== action.payload
+        (todo) => (todo.id || todo._id) !== action.payload
       );
     }
 

@@ -122,7 +122,7 @@ const response=  await api.patch(
     recordCompletion();
 
     // Remove task from Redux
-    dispatch(deleteTodo(todo.id));
+    dispatch(deleteTodo(updateid));
 
     return;
 }
