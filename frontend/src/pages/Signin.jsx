@@ -43,7 +43,7 @@ const Signin = () => {
     catch(err)
     {
       console.log(err);
-      if(err.message =="Request failed with status code 401")
+      if(err)
       setpwdErr("Incorrect Email Id or Password");
     }
     
