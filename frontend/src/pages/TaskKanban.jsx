@@ -420,12 +420,12 @@ const handleTaskArrayChange = (updatedTaskArray) => {
   <DeleteGoalModal
     goal={currentGoal}
     onClose={() => setShowDeleteGoal(false)}
-    onGoalDeleted={(goalId) => {
+    onGoalDeleted={(selectedGoal) => {
       
       // Remove the deleted goal from local state
       setUserGoals((previousGoals) =>
         previousGoals.filter(
-          (goal) => goal._id !== goalId
+          (goal) => goal.id !== selectedGoal
         )
       );
 
