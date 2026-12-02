@@ -91,7 +91,7 @@ function getGreeting()
    {showAddMenu && ( 
     <div className="hidden lg:flex flex-col fixed top-[20%] right-[5%] sm:top-[15%] mt-2 z-1000 
     rounded-lg bg-white shadow-lg border border-gray-100 py-2"> 
-   <Link to="/taskmanager/todays-plan" onClick={() => {setShowAddMenu(false)}} 
+   <Link to="/taskmanager" onClick={() => {setShowAddMenu(false)}} 
    className="flex items-center gap-3 px-4 py-3 text-purple-700 hover:bg-purple-50 hover:text-blue-700" > 
    <ListTodo size={18} /> Add New Task </Link> 
    <Link to="/taskmanager/set-goal" onClick={() => {setShowAddMenu(false)} }
