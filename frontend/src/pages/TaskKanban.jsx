@@ -64,7 +64,7 @@ useEffect(() => {
 
     fetchGoals();
 
-}, [user.userid]);
+}, [user.userid,userGoals]);
 
 async function fetchSelectedGoal()
 {
