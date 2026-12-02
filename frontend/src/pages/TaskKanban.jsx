@@ -296,7 +296,7 @@ const handleTaskArrayChange = (updatedTaskArray) => {
       <option value="">Select a goal</option>
 
       {userGoals.map((goal) => (
-        <option key={goal.id} value={goal.id}>
+        <option key={goal._id} value={goal._id}>
           {goal.goalName}
         </option>
       ))}
