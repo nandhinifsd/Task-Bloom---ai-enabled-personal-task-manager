@@ -296,7 +296,7 @@ const handleTaskArrayChange = (updatedTaskArray) => {
       <option value="">Select a goal</option>
 
       {userGoals.map((goal) => (
-        <option key={goal._id} value={goal._id}>
+        <option key={goal.id} value={goal.id}>
           {goal.goalName}
         </option>
       ))}
@@ -425,7 +425,7 @@ const handleTaskArrayChange = (updatedTaskArray) => {
       // Remove the deleted goal from local state
       setUserGoals((previousGoals) =>
         previousGoals.filter(
-          (goal) => goal.id !== goalId
+          (goal) => goal._id !== goalId
         )
       );
 
