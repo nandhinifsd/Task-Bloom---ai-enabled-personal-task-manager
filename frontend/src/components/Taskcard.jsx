@@ -77,9 +77,11 @@ function getDueColor(dueDate)
 
                    {showDescription &&
                    <>
-                     <p className="text-sm font-semibold text-violet-900 mt-3 mb-2">
-                        {task.description}
-                    </p>
+                     
+                        
+                            <p className="text-sm font-semibold text-violet-900 mt-3 mb-2 whitespace-pre-line">
+                                {task.description}</p>
+                        
                      </>}
                
             </div>

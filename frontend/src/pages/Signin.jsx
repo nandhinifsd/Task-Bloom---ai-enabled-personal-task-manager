@@ -7,7 +7,7 @@ const Signin = () => {
   const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
    const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
-  const[usernameErr,setusernameErr]=useState("");
+  const [usernameErr,setusernameErr]=useState("");
   const[pwdErr,setpwdErr]=useState("");
   //const API="https://smart-ai-enabled-personal-task-manger.onrender.com/users";
   //const API = import.meta.env.VITE_API_URL;

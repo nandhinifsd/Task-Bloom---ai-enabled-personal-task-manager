@@ -26,7 +26,7 @@ const DeleteGoalModal = ({ goal, onClose, onGoalDeleted }) => {
      }
       // Tell TaskKanban that deletion was successful
       if (onGoalDeleted) {
-        onGoalDeleted(goal.id);
+        onGoalDeleted(goal._id);
       }
 
       // Close modal

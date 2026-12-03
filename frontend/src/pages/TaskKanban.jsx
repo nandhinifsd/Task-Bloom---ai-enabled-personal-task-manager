@@ -36,7 +36,7 @@ const user = useSelector((data) => data.auth.user);
 
 });
 //const [sortBy, setSortBy] = useState("default");
-let selectedGoalid;
+//let selectedGoalid;
 
 async function fetchGoals() {
       console.log("inside fetch goals");

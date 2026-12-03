@@ -38,9 +38,9 @@ async function handleSubmit() {
     const formattedTasks = result.tasks.map((task, index) => ({
       id: Date.now() + index,
       taskName: task.taskName,
-      description: `${task.description.whatToDo}
-Quick Tips: ${task.description.quickTips}
-Learning Links: ${task.description.learningLinks}`,
+      description: `${task.description.whatToDo}\n
+              Quick Tips: ${task.description.quickTips}\n
+              Learning Links: ${task.description.learningLinks}`,
       dueDate: task.dueDate,
       priority: task.description.priority || task.priority,
       isSaved: true,
